@@ -1,10 +1,28 @@
-- 👋 Hi, I’m @mceej
-- 👀 I’m interested in becoming a software engineer.
-- 🌱 I’m currently learning back end development.
-- 💞️ I’m looking to collaborate on programming.
-- 📫 You can reach me via email jcarlomorre@gmail.com or jcmorre@mcm.edu.ph
+# Hi, I'm John Carlo 👋
 
-<!---
-mceej/mceej is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software engineering student in Davao City, Philippines. Right now I'm going deep on
+**backend** — APIs, databases, and the unglamorous glue that keeps systems running.
+
+I learn by shipping. Most of what's here is me picking a thing I don't understand yet,
+building something small with it, and breaking it until it makes sense.
+
+---
+
+### What I'm working on
+
+- 🌱 **Learning:** Node.js, REST API design, PostgreSQL, and enough Docker to be dangerous
+- 🔭 **Building:** small backend projects — auth, CRUD services, and scripts that automate my own busywork
+- 🎯 **Goal:** land my first software engineering role
+- 🤝 **Open to:** pairing on side projects and beginner-friendly open source — I'll take the boring ticket
+
+### Tech I work with
+
+[badges: Python, JavaScript, Node.js, PostgreSQL, React, Tailwind, Git, Docker]
+
+### Reach me
+
+- 📫 **Email** — jcarlomorre@gmail.com · jcmorre@mcm.edu.ph
+- 💼 **LinkedIn** — TODO
+- 🌐 **Portfolio** — TODO
+
+Fastest way to get me: email. I read everything that comes in.
