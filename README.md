@@ -22,7 +22,6 @@ building something small with it, and breaking it until it makes sense.
 ### Reach me
 
 - 📫 **Email** — jcarlomorre@gmail.com · jcmorre@mcm.edu.ph
-- 💼 **LinkedIn** — TODO
-- 🌐 **Portfolio** — TODO
+- 🌐 **Portfolio** — https://portfolio-ten-ebon-94.vercel.app
 
 Fastest way to get me: email. I read everything that comes in.
