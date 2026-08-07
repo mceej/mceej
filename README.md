@@ -17,7 +17,7 @@ building something small with it, and breaking it until it makes sense.
 
 ### Tech I work with
 
-[badges: Python, JavaScript, Node.js, PostgreSQL, React, Tailwind, Git, Docker]
+[badges: Python, JavaScript, Node.js, PostgreSQL, React, Tailwind, Git, Docker, n8n]
 
 ### Reach me
 
