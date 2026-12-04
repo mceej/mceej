@@ -1,6 +1,6 @@
 # Hi, I'm John Carlo 👋
 
-Software engineering student in Davao City, Philippines. Right now I'm going deep on
+Software engineer in Davao City, Philippines. Right now I'm going deep on
 **backend** — APIs, databases, and the unglamorous glue that keeps systems running.
 
 I learn by shipping. Most of what's here is me picking a thing I don't understand yet,
